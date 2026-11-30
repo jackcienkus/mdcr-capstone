@@ -4,7 +4,6 @@ from PySide6.QtWidgets import (
 	QGridLayout, QGroupBox, QLabel, QLineEdit, QPushButton, QCheckBox, QFileDialog, QComboBox,
 )
 from PySide6.QtCore import Qt, QRunnable, QThreadPool, Slot, Signal, QObject
-import pandas as pd
 from pipeline import gooey_loader
 
 US_STATES = {

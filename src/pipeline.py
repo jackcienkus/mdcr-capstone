@@ -79,7 +79,7 @@ def load_animation(load_str: str):
 		y = 0
 
 		# if the character is "." or " ", keep it unaltered
-		# switch uppercase to lowercase and vice-versa
+		# switch uppercase to lowercase and vice versa
 		if x != 32 and x != 46:
 			if x > 90:
 				y = x - 32
@@ -188,7 +188,7 @@ def gooey_loader(load_path, save_path, region="USA", save_census=False):
 
 	from docx import Document
 
-	if SET_REGION == None:
+	if SET_REGION is None:
 		SET_REGION = region
 	elif SET_REGION != region:
 		SET_REGION = region
