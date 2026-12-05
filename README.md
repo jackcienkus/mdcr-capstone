@@ -30,18 +30,18 @@ staff?
 ```
 mdcr-capstone/
 ├── docs/
-│   └── INSTRUCTIONS.md     # User instructions for running the program
+│   └── INSTRUCTIONS.md              # User instructions for running the program
 ├── src/
-│   ├── gui_interface.py    # Graphical user interface
-│   ├── pipeline.py         # Data processing / analysis pipeline
-│   └── template-report.docx # Word template used to generate reports
-├── .gitignore              # Files and folders excluded from version control
-├── environment.yml         # Conda environment definition
-├── INSTALL.md              # Installation instructions
-├── LICENSE                 # Project license
-├── program.spec            # PyInstaller build configuration
-├── README.md               # Project overview (this file)
-└── requirements.txt        # Python dependencies (pip)
+│   ├── InstaTemplatePipeline.spec   # PyInstaller build configuration
+│   ├── gui_interface.py             # Graphical user interface
+│   ├── pipeline.py                  # Data processing / analysis pipeline
+│   └── template-report.docx         # Word template used to generate reports
+├── .gitignore                       # Files and folders excluded from version control
+├── environment.yml                  # Conda environment definition
+├── INSTALL.md                       # Installation instructions
+├── LICENSE                          # Project license
+├── README.md                        # Project overview (this file)
+└── requirements.txt                 # Python dependencies (pip)
 ```
 
 
