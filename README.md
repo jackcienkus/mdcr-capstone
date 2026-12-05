@@ -26,9 +26,29 @@ by geography and job category?
 staff?
 
 ## Repository Structure
+
+```
+mdcr-capstone/
+├── docs/
+│   └── INSTRUCTIONS.md     # User instructions for running the program
+├── src/
+│   ├── gui_interface.py    # Graphical user interface
+│   ├── pipeline.py         # Data processing / analysis pipeline
+│   └── template-report.docx # Word template used to generate reports
+├── .gitignore              # Files and folders excluded from version control
+├── environment.yml         # Conda environment definition
+├── INSTALL.md              # Installation instructions
+├── LICENSE                 # Project license
+├── program.spec            # PyInstaller build configuration
+├── README.md               # Project overview (this file)
+└── requirements.txt        # Python dependencies (pip)
+```
+
+
+## Repository Structure
 | File / Folder | Description |
 | :--- | :--- |
-| notebooks/ | Contains exploratory and statistical analysis Jupyter notebooks (`B_Analysis.ipynb`, `C_Analysis.ipynb`). |
+| docs/ | Contains ... |
 | PowerBI_Data/ | Contains data files formatted for PowerBi visualizations |
 | .gitignore | Specifies untracked temporary files and local outputs for Git to ignore |
 | INSTALL.md | Setup and installation instructions for the project |
