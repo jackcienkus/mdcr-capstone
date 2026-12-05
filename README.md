@@ -61,7 +61,7 @@ mdcr-capstone/
 | template-report.docx | Word document template used to generate the reports |
 
 ## Install & Usage Instructions
-* For detailed setup instructions, please see the [Installation & Usage Guide](INSTALL.md)<br>
+* For detailed setup instructions, please see the [Installation & Usage Guide](docs/INSTALL.md)<br>
 * For usage instructions, please see the [Instructions Guide](INSTRUCTIONS.md)
 
 
