@@ -29,4 +29,4 @@ Alternatively, if you would prefer to install the required packages on your mach
 With this, you should now have the necessary tools installed to use the pipeline.
 
 ## Usage Instructions
-For instructions on running the pipeline and program, go to ```INSTRUCTIONS.md```
+For instructions on running the pipeline and program, go to [```INSTRUCTIONS.md```](docs/INSTRUCTIONS.md)
