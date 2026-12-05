@@ -62,6 +62,6 @@ mdcr-capstone/
 
 ## Install & Usage Instructions
 * For detailed setup instructions, please see the [Installation & Usage Guide](docs/INSTALL.md)<br>
-* For usage instructions, please see the [Instructions Guide](INSTRUCTIONS.md)
+* For usage instructions, please see the [Instructions Guide](docs/INSTRUCTIONS.md)
 
 
