@@ -31,6 +31,7 @@ staff?
 mdcr-capstone/
 ├── docs/
 │   └── INSTRUCTIONS.md              # User instructions for running the program
+│   └── INSTALL.md                   # Installation instructions
 ├── src/
 │   ├── InstaTemplatePipeline.spec   # PyInstaller build configuration
 │   ├── gui_interface.py             # Graphical user interface
@@ -38,7 +39,6 @@ mdcr-capstone/
 │   └── template-report.docx         # Word template used to generate reports
 ├── .gitignore                       # Files and folders excluded from version control
 ├── environment.yml                  # Conda environment definition
-├── INSTALL.md                       # Installation instructions
 ├── LICENSE                          # Project license
 ├── README.md                        # Project overview (this file)
 └── requirements.txt                 # Python dependencies (pip)
