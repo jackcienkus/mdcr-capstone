@@ -44,4 +44,6 @@ mdcr-capstone/
 └── requirements.txt                 # Python dependencies (pip)
 ```
 
+## Final Video
+Here is the link to our final video: https://youtu.be/6VGQYZx57mA
 
