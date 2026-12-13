@@ -5,7 +5,7 @@ a = Analysis(
     ['gui_interface.py'],
     pathex=[],
     binaries=[],
-    datas=[('src/template-report.docx', '.')],
+    datas=[('template-report.docx', '.')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
