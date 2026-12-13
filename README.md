@@ -45,5 +45,5 @@ mdcr-capstone/
 ```
 
 ## Final Video
-Here is the link to our final video: [MDCR -Final Video](https://youtu.be/6VGQYZx57mA)
+Here is the link to our final video: [MDCR Final Video](https://youtu.be/6VGQYZx57mA)
 
