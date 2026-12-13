@@ -238,7 +238,7 @@ def census_loader(region="USA", save_data=False, output_dir=None):
 	import requests
 
 	dataset_url = "https://api.census.gov/data/2018/acs/acs5/eeo" # 2018
-	api_key = "32685a5c4ce6a6c58598b54cce7cf23a6608f8f0"
+	api_key = Path("api_key.txt").read_text(encoding="utf-8").strip()
 
 	metadata_url = f"{dataset_url}/variables.json"
 	meta_response = requests.get(metadata_url)
